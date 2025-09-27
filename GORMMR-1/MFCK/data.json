@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": "1758930300712",
+      "username": "Amar ",
+      "email": "hotasiddig@gmail.com",
+      "phone": "+249128903790",
+      "passwordHash": "$2b$10$ohw./BhGyxl6a6ElB.tCTuZ3.ZOHAVt72pC51hretRN9WH2PzArpi",
+      "plan": "VIP_10",
+      "balance": 0,
+      "trc20": null,
+      "referralCode": "CMCTB4DC",
+      "referredBy": null,
+      "referrals": [],
+      "ipHistory": [
+        "197.252.1.110, 10.82.10.110"
+      ],
+      "lastWithdrawalAt": null,
+      "dayCounter": 0,
+      "pendingReferralGate": false,
+      "registeredAt": "2025-09-26T23:45:00.712Z",
+      "withdrawalHistory": [],
+      "securityQuestions": {
+        "pet": "كلب",
+        "friend": "merac",
+        "car": "honda"
+      }
+    },
+    {
+      "id": "1758932358289",
+      "username": "Kolp",
+      "email": "toritodominic27@gmail.com",
+      "phone": "+2499023452174",
+      "passwordHash": "$2b$10$Et3qwNtpd1YoCNZN.AGx8.7zPW1/Od.xyE7uX5DE/5kpb5EixMI9K",
+      "plan": "VIP_6",
+      "balance": 0,
+      "trc20": null,
+      "referralCode": "4DFIVK11",
+      "referredBy": null,
+      "referrals": [],
+      "ipHistory": [
+        "197.252.1.110, 10.82.2.49"
+      ],
+      "lastWithdrawalAt": null,
+      "dayCounter": 0,
+      "pendingReferralGate": false,
+      "registeredAt": "2025-09-27T00:19:18.289Z",
+      "withdrawalHistory": [],
+      "securityQuestions": {
+        "pet": "كلب",
+        "friend": "merac",
+        "car": "lion"
+      }
+    },
+    {
+      "id": "1758934459261",
+      "username": "محمود",
+      "email": "sam6661116gmail.com",
+      "phone": "+249128903790",
+      "passwordHash": "$2b$10$aH1ZZyG62t5lFGC8fb9FlumdrzjxVqFglXfC1tFBMYHjSaeQpdwi6",
+      "plan": "VIP_10",
+      "balance": 0,
+      "trc20": null,
+      "referralCode": "0T6G79ZI",
+      "referredBy": null,
+      "referrals": [],
+      "ipHistory": [
+        "172.104.96.64, 10.82.2.49"
+      ],
+      "lastWithdrawalAt": null,
+      "dayCounter": 0,
+      "pendingReferralGate": false,
+      "registeredAt": "2025-09-27T00:54:19.261Z",
+      "withdrawalHistory": [],
+      "securityQuestions": {
+        "pet": "حمار",
+        "friend": "جون",
+        "car": "كورلا"
+      }
+    }
+  ],
+  "deposits": [],
+  "withdrawals": [],
+  "transactions": [],
+  "settings": {
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "version": "1.0.0",
+    "maintenanceMode": false,
+    "registrationEnabled": true
+  }
+}
